@@ -22,7 +22,7 @@ I don't just glue APIs together. Whether I'm wiring up microcontrollers, debuggi
 ### 🧠 Personal AI Assistant
 A local-first, modular AI-powered coding assistant integrated within a Next.js application. Features a custom UI, project-level memory, skills-based execution layers, and a deterministic architecture for tracking development progress via a node-based timeline.
 
-### 🧾 DevBill
+### 🧾 DevBill-https://devbill-self.vercel.app
 A sleek, full-stack invoicing and client management platform. Completely re-architected from Vite/Express/MongoDB to **Next.js + Supabase (PostgreSQL)**. Features real-time optimistic UI mutations, complex data synchronization, and a custom alphanumeric invoice generation engine.
 
 ### 🛡️ CTF & Security
